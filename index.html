@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>翻牌遊戲 - 記憶配對</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🎴 翻牌遊戲</h1>
+            <p class="subtitle">找到所有匹配的牌對</p>
+        </header>
+
+        <div class="stats">
+            <div class="stat-item">
+                <span class="stat-label">翻牌次數：</span>
+                <span class="stat-value" id="moves">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">已配對：</span>
+                <span class="stat-value"><span id="matches">0</span>/8</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">最佳成績：</span>
+                <span class="stat-value" id="bestScore">-</span>
+            </div>
+        </div>
+
+        <div class="difficulty-selector">
+            <button class="difficulty-btn active" data-difficulty="easy">簡單 (4x2)</button>
+            <button class="difficulty-btn" data-difficulty="medium">中等 (4x3)</button>
+            <button class="difficulty-btn" data-difficulty="hard">困難 (4x4)</button>
+        </div>
+
+        <div class="game-board" id="gameBoard"></div>
+
+        <div class="button-group">
+            <button class="btn btn-reset" id="resetBtn">🔄 重新開始</button>
+            <button class="btn btn-hint" id="hintBtn">💡 提示</button>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
